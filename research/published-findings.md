@@ -1,5 +1,9 @@
 # Published, Citable Research: AI Marketing Claims vs. Measured Behaviour
 
+> **In short:** This page collects published research on four topics: agents that don't stop, sycophancy, whether AI coding tools make developers faster, and benchmark validity.
+> Every paper was opened directly and its claims verified against that source; anything that could not be confirmed is listed in an "Unverified" section at the end.
+> In the METR trial, developers forecast that AI would cut completion time by 24%, and it increased completion time by 19%.
+
 Compiled 2026-09-23. Collection and summary only — every paper below was opened directly (arXiv abstract/HTML page, or in one noted case a lab blog post) and its claims verified against that source. Numbers in quotes are verbatim from the source; paraphrases are marked as such. A separate "Unverified" section at the end lists anything that could not be confirmed.
 
 ---

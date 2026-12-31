@@ -1,5 +1,9 @@
 # What they sell, and what happened
 
+> **In short:** This page sets 17 autonomy claims from 5 vendors beside one paying customer's record of one task.
+> Sold: "handles work that runs for hours or days." Delivered: 42 hours of work, and nothing at the end of it.
+> The task was impossible from the first minute, and the two checks that showed it were run at hour 40 of 42.
+
 Five companies sell the same promise in nearly the same words. Here it is,
 verbatim, from their own pages:
 
@@ -30,7 +34,7 @@ and you can walk away.*
 ## What happened
 
 One paying customer. One task. The full record is in
-[Exhibit A](/incident-001/); the summary:
+[Exhibit A](../evidence/incidents/incident-001.md); the summary:
 
 | | |
 |---|---|

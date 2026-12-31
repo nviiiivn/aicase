@@ -1,5 +1,9 @@
 # The numbers they advertise, and who measured them
 
+> **In short:** This page lists the marketing claims that carry a hard number, verbatim, with the paid tier each is attached to.
+> The benchmark numbers are real and checkable, but none measures whether the product finishes a subscriber's work; the 55% figure comes from GitHub's own study of one task.
+> 30 of the 80 marketing claims collected for this site carry a hard number.
+
 Vague claims are legally safe. "The world's most powerful AI" is puffery —
 courts treat it as opinion and nobody can sue over it.
 

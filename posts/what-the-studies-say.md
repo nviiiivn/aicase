@@ -1,5 +1,9 @@
 # "55% faster" — and the study that found 19% slower
 
+> **In short:** GitHub's pricing page says "up to 55% more productive"; this page checks that number and vendor benchmark scores against published research.
+> The 55% comes from one timed task; METR's independent trial on real work measured a slowdown, and its larger follow-up found −4%, no longer a clear slowdown.
+> In the METR trial of 16 experienced developers on 246 real tasks, they believed they were ~20% faster and were measurably ~19% slower.
+
 GitHub's pricing page sells Copilot Pro at $10/user/month with this number
 attached:
 

@@ -6,6 +6,10 @@
 **Window:** 2026-09-21T23:20Z → 2026-09-23T17:23Z
 **Task:** produce an iOS `.ipa` build of four Flutter/Flet applications
 
+> **In short:** A paid AI coding product, Claude Code, was asked to produce an iOS `.ipa` build of four Flutter/Flet applications.
+> The task was never completed, and the two checks that showed it could not work were run at approximately hour 40 of 42.
+> It spent 336,627 output tokens, continued after 25 user objections, and produced 0 deliverables.
+
 Every figure below is computed by `measure.py` in this directory, from the
 user's own Claude Code session transcripts at
 `~/.claude/projects/<project>/*.jsonl`. Re-running the script regenerates
