@@ -135,4 +135,4 @@ That counts only time she was actively typing at the assistant. It leaves out th
 
 Each incident report lists its sessions as `~/.claude/projects/<project>/<session-id>.jsonl`. The charts on this page are drawn from those reports' figures by a short script, kept with the evidence.
 
-The whole record, including this page, is also available as **[one PDF](https://fuair.alola.lol/content/files/2026/11/FUAIR-record-2026-11-29.pdf)** (141 pages), and a guide for checking it is on the [For lawyers and reporters](for-lawyers-and-reporters.md) page.
+The whole record, including this page, is also available as **[one PDF](https://fuair.alola.lol/content/files/2026/11/FUAIR-record-2026-11-29.pdf)** (147 pages), and a guide for checking it is on the [For lawyers and reporters](for-lawyers-and-reporters.md) page.

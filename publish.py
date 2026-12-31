@@ -138,7 +138,7 @@ def md_to_html(md):
     html = re.sub(r"^---$", "<hr>", html, flags=re.M)
     html = re.sub(r"`([^`]+)`", r"<code>\1</code>", html)
     html = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", html)
-    html = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2">\1</a>', html)
+    html = re.sub(r"\[([^\]]+)\]\(((?:https?://|/|#)[^)]+)\)", r'<a href="\2">\1</a>', html)
 
     blocks, buf = [], []
     for ln in html.split("\n"):
@@ -163,9 +163,16 @@ def md_to_html(md):
                                 if x.lstrip().startswith("> "))
             final.append(f"<blockquote><p>{inner}</p></blockquote>")
         elif b.lstrip().startswith(("- ", "* ")):
-            items = "".join(f"<li>{x.lstrip()[2:]}</li>" for x in b.split("\n")
-                            if x.lstrip()[:2] in ("- ", "* "))
-            final.append(f"<ul>{items}</ul>")
+            # a list item can run over several lines: keep the later ones too
+            items = []
+            for x in (y.strip() for y in b.split("\n")):
+                if x[:2] in ("- ", "* "):
+                    items.append(x[2:])
+                elif re.match(r"\d+\. ", x):
+                    items[-1] += "<br>" + x
+                else:
+                    items[-1] += " " + x
+            final.append("<ul>" + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
         else:
             final.append("<p>" + b.replace("\n", " ") + "</p>")
     return "\n".join(final)

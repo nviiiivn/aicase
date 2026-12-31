@@ -20,7 +20,7 @@
 | Marketing claims | 80 vendor claims copied word for word with URL and date read | [Every claim, verbatim](../../posts/every-claim.md) |
 | Research | Published studies on AI coding productivity and agent behaviour, each opened and checked | [The research file](../../research/published-findings.md) |
 | Law | A citation inventory of US false-advertising and deceptive-practice law, now including the 2026 class actions against Anthropic | [The law](../../research/legal-framework.md) |
-| The whole record as one file | Every page above in one PDF | [Download the PDF](#pdf) |
+| The whole record as one file | Every page above in one PDF | [Download the PDF](https://fuair.alola.lol/content/files/2026/11/FUAIR-record-2026-11-29.pdf) |
 
 ## 2. Where the numbers come from
 
@@ -56,4 +56,4 @@ Anthropic's US consumer terms ([section 13](https://www.anthropic.com/legal/cons
 <a id="pdf"></a>
 ## 6. The whole record as one file
 
-**[Download the whole record as one PDF](https://fuair.alola.lol/content/files/2026/11/FUAIR-record-2026-11-29.pdf)**: 141 pages, 3.5 MB, made 2026-11-29. It contains every page on this site in reading order, with the screenshots and charts, a contents page, and each page's web address.
+**[Download the whole record as one PDF](https://fuair.alola.lol/content/files/2026/11/FUAIR-record-2026-11-29.pdf)**: 147 pages, 3.5 MB, made 2026-11-29. It contains every page on this site in reading order, with the screenshots and charts, a contents page, and each page's web address.
