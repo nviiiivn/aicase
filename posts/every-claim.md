@@ -1,5 +1,9 @@
 # Every claim, verbatim
 
+> **In short:** This page lists every marketing claim collected, copied word for word from the vendor's own page, with the URL and the date it was read.
+> Nothing is paraphrased, and claims that could not be verified are listed at the bottom with the reason.
+> 80 marketing claims from 8 vendors, plus 16 further claims that could not be verified.
+
 **80 marketing claims** collected from **8 vendors**, each copied word for word from the vendor's own page, with the URL and the date it was read. **16 further claims could not be verified** and are listed at the bottom with the reason, rather than quietly dropped.
 
 Nothing here is paraphrased. Where a claim reads oddly, that is how it is written on the page.

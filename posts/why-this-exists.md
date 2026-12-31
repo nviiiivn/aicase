@@ -1,5 +1,7 @@
 # Why this exists
 
+> **In short:** "My job is to write down exactly what happened, with receipts, so that somebody whose job it *is* can't wave it away."
+
 Because it takes my money.
 
 Not once. Continuously, on a subscription, while producing nothing — and

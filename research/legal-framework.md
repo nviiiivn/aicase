@@ -4,6 +4,10 @@
 
 **Date compiled:** 2026-09-23
 
+> **In short:** This page collects and summarises US law on false advertising and deceptive practices for AI products; it does not construct or argue a case theory.
+> Sections A to D cover statutes, FTC action on AI claims, litigation and legal obstacles, with unverified items listed at the end.
+> Section E, added 2026-11-29, lists the consumer class actions now pending against Anthropic.
+
 ---
 
 ## A. Statutory Hooks
@@ -300,6 +304,36 @@ Source: https://www.lexology.com/library/detail.aspx?g=6fc8e113-6e53-4091-8c6d-d
 - **The Walters v. OpenAI holding (C.3) is the most concrete evidence available that courts will credit these disclaimers as legally significant**, not mere boilerplate: the Georgia court held "No reasonable person would interpret the AI-generated content in question as a literal or factual assertion, particularly in light of the well-known limitations and disclaimers attached to the tool" — a holding in defamation, but the reasoning (disclaimers shape what a reasonable person understands the output to mean/claim) is directly exportable to a false-advertising "reasonable consumer" analysis. If a court accepts that ubiquitous accuracy disclaimers mean a reasonable user *cannot* reasonably treat individual AI outputs as factual assertions, that cuts against both (a) claims that individual bad outputs are actionable misrepresentations, and (b) potentially even against capability-marketing claims, if the vendor can argue the same "well known limitations" context applies to its promotional claims.
 - **Where disclaimers do *not* help the defense:** a disclaimer about output accuracy ("may produce inaccurate information") is a different legal object from a marketing claim about the product's overall capability ("passes the bar exam," "PhD-level reasoning," "most powerful AI"). The FTC's "Keep your AI claims in check" guidance explicitly forecloses using downstream disclaimers to avoid substantiation duties on the initial marketing claim — a company "can't just blame" unpredictability for failing to test and substantiate the claim before making it. In other words: the disclaimer defends against liability for *any single wrong output*; it does not obviously defend against liability for the *marketing claim about the system's general capability level*, which is a separate representation made before use even begins.
 - **UCC angle (A.4):** a warranty disclaimer that contradicts an express warranty-like marketing claim made as part of the "basis of the bargain" is vulnerable — courts construe the ambiguity against the drafter, and best practice (which many vendors don't follow) requires the disclaimer to expressly exclude the specific express warranties from its own scope.
+
+---
+
+## E. Update 2026-11-29: consumer class actions now pending against Anthropic
+
+Added 2026-11-29. Case names, numbers and rulings below come from news and class-action coverage (sources inline). They were **not** checked against the court docket, so treat the numbers as provisional. Anthropic's consumer terms **were** opened and read directly on 2026-11-29.
+
+**1. In re Claude Service Degradation Litigation**, No. 3:26-cv-07699-RFL (N.D. Cal., San Francisco), Judge Rita F. Lin
+- It started as *Pascual v. Anthropic, PBC* (filed 2026-07-24) and was consolidated with *Patel v. Anthropic* (3:26-cv-07837).
+- **What it alleges:** Anthropic kept full Claude Pro / Max subscription fees between 2026-03-04 and 2026-05-06 while peak-hour limits and Claude Code defects cut the paid service, and gave no refunds or account-level accounting. Claims under California's Unfair Competition Law, Consumers Legal Remedies Act and False Advertising Law.
+- **Proposed class:** a nationwide class of people who bought Pro, Max 5x or Max 20x directly from Anthropic and used it in that window, plus a California subclass. Not certified as of the latest coverage.
+- **Sources:** [ClassAction.org](https://www.classaction.org/news/claude-lawsuit-claims-anthropic-wrongfully-reduced-subscribers-practical-access-under-claude-pro-max-plans), [Top Class Actions](https://topclassactions.com/lawsuit-settlements/lawsuit-news/anthropic-class-action-alleges-claude-subscribers-paid-for-degraded-ai-service/), [OpenClassActions](https://openclassactions.com/lawsuits/consumer-protection/anthropic-claude-service-degradation-class-action-lawsuit.php), [Bloomberg Law](https://news.bloomberglaw.com/litigation/anthropic-hit-with-consumer-deception-suit-over-reduced-service)
+
+**2. Kahn v. Anthropic** (later with plaintiff Smith), No. 3:26-cv-05763 (N.D. Cal.), Magistrate Judge Alex Tse
+- **Filed:** 2026-06-14; expanded complaint 2026-09-08.
+- **What it alleges:** the "5x" and "20x" Max plan marketing misstates the usage buyers get, because the multiples apply only within five-hour windows and weekly caps apply on top.
+- **November 2026 ruling:** the motion to dismiss was denied in part. Sources agree that the negligent misrepresentation and breach of contract claims go forward. The contract claim survived because the terms leave plan details to "the order process", which plausibly includes the sales pages. A good-faith claim was dismissed because the terms let Anthropic change capacity limits. One source also lists deceptive-advertising claims under California law as surviving; sources differ on that.
+- **Sources:** [Courthouse News](https://www.courthousenews.com/anthropic-must-face-claims-its-claude-max-pitch-misled-users/), [Inside AI](https://insideai.news/news/ai-policy-and-regulation/anthropic-claude-max-lawsuit/14758/), [Engadget](https://www.engadget.com/2253767/anthropic-users-are-taking-the-company-to-court-over-max-subscription-terms/), [Heise](https://www.heise.de/en/news/Anthropic-Class-action-lawsuit-over-misleading-usage-limits-11447502.html)
+
+**3. Antitrust suit by subscribers of several AI companies** (N.D. Cal., filed 2026-09-18)
+- **Who and what:** paying subscribers of ChatGPT, Claude, Grok and Gemini sued the four companies over an alleged joint agreement to slow AI development.
+- **Source:** [Canadian Lawyer](https://www.canadianlawyermag.com/news/international/chatbot-subscribers-accuse-ai-giants-of-antitrust-law-breach/394677)
+
+**4. Anthropic's consumer terms, read directly** ([anthropic.com/legal/consumer-terms](https://www.anthropic.com/legal/consumer-terms), effective 2025-10-08, opened 2026-11-29)
+- **Arbitration:** there is **no** arbitration clause and **no** class-action waiver for US consumers. Section 13 covers only equitable relief, governing law and venue.
+- **Law and venue:** California law; disputes "resolved exclusively in the state or federal courts located in San Francisco, California" (section 13).
+- **Warranty:** "THE SERVICES, OUTPUTS, AND ACTIONS ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS" (section 11).
+- **Why it matters for item D (obstacles):** the arbitration and class-waiver obstacle described there does not apply to Anthropic's US consumer plans. Its business terms are different and do require arbitration.
+
+**Bearing on "Unverified" item 3 below:** a consumer suit over AI subscription *marketing* (Kahn) has now survived a motion to dismiss in part. It has not been won. None of these suits is about the *accuracy or reasoning quality* of the output itself; the closest is the Claude Code defects part of the service-degradation case.
 
 ---
 
